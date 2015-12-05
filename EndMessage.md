@@ -20,10 +20,10 @@ The following json exemplifies the representation of this message
 
     {
                "type": "org.celstec.arlearn2.beans.generalItem.EndMessage",
-               "gameId": 5794474118610944,
+               "gameId": 1234,
                "deleted": false,
                "lastModificationDate": 1448030501072,
-               "id": 6259055274229760,
+               "id": 12345,
                "sortKey": 0,
                "scope": "user",
                "name": "Gefeliciteerd!",
