@@ -34,17 +34,17 @@ The following json exemplifies the representation of this message
                          {
                               "type": "org.celstec.arlearn2.beans.dependencies.ActionDependency",
                               "action": "answer_correct",
-                              "generalItemId": 5896830785159168
+                              "generalItemId": 5678
                          },
                          {
                               "type": "org.celstec.arlearn2.beans.dependencies.ActionDependency",
                               "action": "answer_correct",
-                              "generalItemId": 5054933443280896
+                              "generalItemId": 6789
                          },
                          {
                               "type": "org.celstec.arlearn2.beans.dependencies.ActionDependency",
                               "action": "answer_correct",
-                              "generalItemId": 6459780738580480
+                              "generalItemId": 9012
                          }
                     ]
                },
